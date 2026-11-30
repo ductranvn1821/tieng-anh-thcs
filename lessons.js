@@ -47,6 +47,30 @@ window.LESSONS = [
   ]
  },
  {
+  "id": "lop6-unit03",
+  "grade": 6,
+  "unit": 3,
+  "title": "My Friends",
+  "vi": "Bạn bè của em",
+  "emoji": "👫",
+  "date": "2026-11-30",
+  "path": "2026-11-30/lop6-unit03-my-friends.html",
+  "words": [
+   "kind",
+   "friendly",
+   "creative",
+   "clever",
+   "hard-working",
+   "confident",
+   "funny",
+   "caring",
+   "shy",
+   "careful",
+   "active",
+   "glasses"
+  ]
+ },
+ {
   "id": "lop7-unit01",
   "grade": 7,
   "unit": 1,

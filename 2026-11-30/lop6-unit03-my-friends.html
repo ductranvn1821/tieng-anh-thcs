@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lớp 6 · Unit 3: My Friends</title>
+<meta name="description" content="Bạn bè của em — Tiếng Anh lớp 6, Unit 3">
+<link rel="stylesheet" href="../common/lesson.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/icon-32.png">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+</head>
+<body>
+<div id="app"></div>
+<script>window.LESSON = {
+ "id": "lop6-unit03",
+ "grade": 6,
+ "unit": 3,
+ "title": "My Friends",
+ "vi": "Bạn bè của em",
+ "emoji": "👫",
+ "date": "2026-11-30",
+ "book": "Global Success 6 – Tập 1, Unit 3 (tr. 26–35)",
+ "note": "Bám Unit 3 sách Global Success 6: bộ phận cơ thể và ngoại hình, tính từ chỉ tính cách, âm /b/ và /p/, thì hiện tại tiếp diễn (và phân biệt với hiện tại đơn), hỏi về ngoại hình và tính cách (What does he/she look like? / What is he/she like?). Hội thoại và bài đọc viết lại cho em luyện thêm.",
+ "vocab": [
+  {
+   "w": "kind",
+   "pos": "adj",
+   "ipa": "/kaɪnd/",
+   "vi": "tốt bụng",
+   "ex": "Hoa is very kind. She shares her lunch with me.",
+   "exVi": "Hoa rất tốt bụng. Bạn ấy chia bữa trưa với mình.",
+   "pic": "../img/03_friends_personality/kind.png"
+  },
+  {
+   "w": "friendly",
+   "pos": "adj",
+   "ipa": "/ˈfrendli/",
+   "vi": "thân thiện",
+   "ex": "My new classmates are friendly.",
+   "exVi": "Các bạn cùng lớp mới của mình rất thân thiện.",
+   "pic": "../img/03_friends_personality/friendly.png"
+  },
+  {
+   "w": "creative",
+   "pos": "adj",
+   "ipa": "/kriˈeɪtɪv/",
+   "vi": "sáng tạo",
+   "ex": "Mai is creative. She always has new ideas.",
+   "exVi": "Mai sáng tạo lắm. Bạn ấy luôn có ý tưởng mới.",
+   "pic": "../img/03_friends_personality/creative.png"
+  },
+  {
+   "w": "clever",
+   "pos": "adj",
+   "ipa": "/ˈklevə(r)/",
+   "vi": "thông minh, lanh lợi",
+   "ex": "He learns things quickly. He's clever.",
+   "exVi": "Bạn ấy học rất nhanh. Bạn ấy thông minh.",
+   "pic": "../img/03_friends_personality/clever.png"
+  },
+  {
+   "w": "hard-working",
+   "pos": "adj",
+   "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
+   "vi": "chăm chỉ",
+   "ex": "My sister is hard-working. She does her homework before class.",
+   "exVi": "Chị mình chăm chỉ. Chị ấy làm bài trước giờ học.",
+   "pic": "../img/03_friends_personality/hard-working.png"
+  },
+  {
+   "w": "confident",
+   "pos": "adj",
+   "ipa": "/ˈkɒnfɪdənt/",
+   "vi": "tự tin",
+   "ex": "Nam is confident when he speaks English.",
+   "exVi": "Nam rất tự tin khi nói tiếng Anh.",
+   "pic": "../img/03_friends_personality/confident.png"
+  },
+  {
+   "w": "funny",
+   "pos": "adj",
+   "ipa": "/ˈfʌni/",
+   "vi": "vui tính, hài hước",
+   "ex": "Tom is funny. He makes everyone laugh.",
+   "exVi": "Tom vui tính lắm. Bạn ấy làm mọi người bật cười.",
+   "pic": "../img/03_friends_personality/funny.png"
+  },
+  {
+   "w": "caring",
+   "pos": "adj",
+   "ipa": "/ˈkeərɪŋ/",
+   "vi": "chu đáo, biết quan tâm",
+   "ex": "She is a caring person. She cares about everybody.",
+   "exVi": "Bạn ấy là người chu đáo, luôn quan tâm mọi người.",
+   "pic": "../img/03_friends_personality/caring.png"
+  },
+  {
+   "w": "shy",
+   "pos": "adj",
+   "ipa": "/ʃaɪ/",
+   "vi": "nhút nhát",
+   "ex": "Lan is shy. She doesn't talk much in class.",
+   "exVi": "Lan nhút nhát. Bạn ấy ít nói trong lớp.",
+   "pic": "../img/03_friends_personality/shy.png"
+  },
+  {
+   "w": "careful",
+   "pos": "adj",
+   "ipa": "/ˈkeəfl/",
+   "vi": "cẩn thận",
+   "emo": "🧐",
+   "ex": "Kim is careful. She checks her answers twice.",
+   "exVi": "Kim cẩn thận. Bạn ấy kiểm tra đáp án hai lần."
+  },
+  {
+   "w": "active",
+   "pos": "adj",
+   "ipa": "/ˈæktɪv/",
+   "vi": "năng động",
+   "emo": "🏃",
+   "ex": "My best friend is active. She likes sports.",
+   "exVi": "Bạn thân của mình năng động. Bạn ấy thích thể thao."
+  },
+  {
+   "w": "glasses",
+   "pos": "n",
+   "ipa": "/ˈɡlɑːsɪz/",
+   "vi": "kính mắt",
+   "emo": "👓",
+   "ex": "She has glasses and long black hair.",
+   "exVi": "Bạn ấy đeo kính và có mái tóc đen dài."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Thì hiện tại tiếp diễn (Present continuous)",
+   "exp": "Dùng cho hành động <b>đang xảy ra ngay lúc nói<\/b>.<ul><li>Hay đi với <b>now, at present, at the moment, Look!, Listen!<\/b><\/li><li>Động từ thêm <b>-ing<\/b>: read → reading, make → mak<b>ing<\/b> (bỏ e), swim → swim<b>ming<\/b> (gấp đôi phụ âm).<\/li><li><b>am / is / are<\/b> chia theo chủ ngữ: I am · he/she/it is · you/we/they are.<\/li><\/ul>",
+   "forms": [
+    "(+) S + am / is / are + V-ing",
+    "(−) S + am not / isn't / aren't + V-ing",
+    "(?) Am / Is / Are + S + V-ing?  →  Yes, S am/is/are. / No, S isn't/aren't."
+   ],
+   "examples": [
+    {
+     "en": "I'm doing my homework at the moment.",
+     "vi": "Lúc này mình đang làm bài tập."
+    },
+    {
+     "en": "They're playing football now.",
+     "vi": "Bây giờ họ đang chơi bóng đá."
+    },
+    {
+     "en": "My sister isn't making a cake.",
+     "vi": "Chị mình không đang làm bánh."
+    },
+    {
+     "en": "Are you reading now? – Yes, I am.",
+     "vi": "Bạn đang đọc sách à? – Ừ, đúng vậy."
+    }
+   ]
+  },
+  {
+   "title": "Hiện tại đơn hay hiện tại tiếp diễn?",
+   "exp": "<ul><li><b>Hiện tại đơn<\/b>: việc <b>thường xuyên<\/b>, thói quen, cố định (every day, usually, always, often).<\/li><li><b>Hiện tại tiếp diễn<\/b>: việc <b>đang diễn ra bây giờ<\/b> (now, at the moment, Look!).<\/li><\/ul>Hỏi về bạn bè:<ul><li><b>What does he/she look like?<\/b> → hỏi <b>ngoại hình<\/b> (tóc, mắt, cao/thấp).<\/li><li><b>What is he/she like?<\/b> → hỏi <b>tính cách<\/b> (kind, funny…).<\/li><\/ul>",
+   "forms": [
+    "Every day / usually → S + V(s/es)",
+    "Now / Look! → S + am/is/are + V-ing",
+    "What does she look like? → She's tall with short hair.",
+    "What is she like? → She's kind and creative."
+   ],
+   "examples": [
+    {
+     "en": "Mai usually cycles to school, but today she's walking.",
+     "vi": "Mai thường đạp xe đi học, nhưng hôm nay bạn ấy đang đi bộ."
+    },
+    {
+     "en": "Look! What is he playing?",
+     "vi": "Nhìn kìa! Bạn ấy đang chơi gì thế?"
+    },
+    {
+     "en": "What does your best friend look like? – She's short with curly hair.",
+     "vi": "Bạn thân của bạn trông thế nào? – Bạn ấy thấp, tóc xoăn."
+    },
+    {
+     "en": "What is he like? – He's funny and kind.",
+     "vi": "Bạn ấy tính thế nào? – Bạn ấy vui tính và tốt bụng."
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Hỏi về bạn thân (Asking about appearance and personality)",
+  "people": {
+   "A": "Khoa",
+   "B": "An"
+  },
+  "lines": [
+   {
+    "who": "A",
+    "en": "Who are you waiting for, An?",
+    "vi": "An đang đợi ai thế?"
+   },
+   {
+    "who": "B",
+    "en": "I'm waiting for my best friend, Thu.",
+    "vi": "Mình đang đợi bạn thân, Thu."
+   },
+   {
+    "who": "A",
+    "en": "What does she look like?",
+    "vi": "Bạn ấy trông thế nào?"
+   },
+   {
+    "who": "B",
+    "en": "She's tall with long black hair. She has glasses.",
+    "vi": "Bạn ấy cao, tóc đen dài. Bạn ấy đeo kính."
+   },
+   {
+    "who": "A",
+    "en": "What is she like?",
+    "vi": "Bạn ấy tính thế nào?"
+   },
+   {
+    "who": "B",
+    "en": "She's very kind and funny. Look! She's coming now.",
+    "vi": "Bạn ấy rất tốt bụng và vui tính. Nhìn kìa! Bạn ấy đang đến rồi."
+   }
+  ]
+ },
+ "reading": {
+  "title": "Dear Diary — My best friend",
+  "en": [
+   "Dear Diary, my best friend is Quang. We are in the same class. Quang is short with curly black hair and big brown eyes. He has a round face and a big smile.",
+   "Quang is clever and hard-working. He always helps me with my maths homework. He is also funny, so everyone in our class likes him. He plays the guitar very well.",
+   "Right now, I'm writing this diary in my bedroom, and Quang is practising the guitar for the school concert. I like him because he is kind and he always makes me laugh."
+  ],
+  "vi": [
+   "Nhật ký thân mến, bạn thân của mình là Quang. Chúng mình học cùng lớp. Quang thấp, tóc đen xoăn và đôi mắt nâu to. Bạn ấy có khuôn mặt tròn và nụ cười tươi.",
+   "Quang thông minh và chăm chỉ. Bạn ấy luôn giúp mình làm bài tập Toán. Bạn ấy còn vui tính nên cả lớp ai cũng quý. Bạn ấy chơi ghi-ta rất giỏi.",
+   "Ngay lúc này, mình đang viết nhật ký trong phòng, còn Quang đang tập ghi-ta cho buổi hoà nhạc của trường. Mình quý Quang vì bạn ấy tốt bụng và luôn làm mình bật cười."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Look! The boys ___ football in the yard.",
+   "opts": [
+    "play",
+    "plays",
+    "are playing",
+    "is playing"
+   ],
+   "a": 2,
+   "why": "Có “Look!” → hành động đang xảy ra → hiện tại tiếp diễn; chủ ngữ số nhiều → are playing."
+  },
+  {
+   "q": "My sister ___ a sandwich at the moment.",
+   "opts": [
+    "isn't making",
+    "doesn't make",
+    "not make",
+    "aren't making"
+   ],
+   "a": 0,
+   "why": "“at the moment” → hiện tại tiếp diễn; “my sister” số ít → isn't making."
+  },
+  {
+   "q": "Mai usually ___ to school by bike.",
+   "opts": [
+    "is cycling",
+    "cycles",
+    "cycle",
+    "are cycling"
+   ],
+   "a": 1,
+   "why": "“usually” chỉ thói quen → hiện tại đơn; chủ ngữ số ít → cycles."
+  },
+  {
+   "q": "Nick makes everyone laugh. He is very ___.",
+   "opts": [
+    "shy",
+    "careful",
+    "funny",
+    "hard-working"
+   ],
+   "a": 2,
+   "why": "Làm mọi người cười → funny (vui tính, hài hước)."
+  },
+  {
+   "q": "A: \"What does your friend look like?\" – B: \"___\"",
+   "opts": [
+    "She's kind and creative.",
+    "She's tall with short hair.",
+    "She likes drawing.",
+    "She's reading now."
+   ],
+   "a": 1,
+   "why": "“look like” hỏi ngoại hình → trả lời về dáng người, tóc, mắt. “kind, creative” là tính cách (hỏi bằng What is she like?)."
+  },
+  {
+   "q": "In the diary, what is Quang doing now?",
+   "opts": [
+    "Doing maths homework",
+    "Writing a diary",
+    "Practising the guitar",
+    "Playing football"
+   ],
+   "a": 2,
+   "why": "Bài đọc: “Quang is practising the guitar for the school concert.” Người đang viết nhật ký là bạn của Quang."
+  }
+ ]
+};</script>
+<script src="../config.js"></script>
+<script src="../common/tracker.js"></script>
+<script src="../common/practice.js"></script>
+<script src="../common/games.js"></script>
+<script src="../common/lesson.js"></script>
+</body>
+</html>
