@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lớp 6 · Unit 2: My House</title>
+<meta name="description" content="Ngôi nhà của em — Tiếng Anh lớp 6, Unit 2">
+<link rel="stylesheet" href="../common/lesson.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/icon-32.png">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+</head>
+<body>
+<div id="app"></div>
+<script>window.LESSON = {
+ "id": "lop6-unit02",
+ "grade": 6,
+ "unit": 2,
+ "title": "My House",
+ "vi": "Ngôi nhà của em",
+ "emoji": "🏠",
+ "date": "2026-11-30",
+ "book": "Global Success 6 – Tập 1, Unit 2 (tr. 16–25)",
+ "note": "Bám Unit 2 sách Global Success 6: các kiểu nhà, phòng và đồ đạc trong nhà, âm cuối /s/ và /z/, sở hữu cách ('s), giới từ chỉ vị trí, đưa ra gợi ý (How about + V-ing? / Let's + V). Hội thoại và bài đọc viết lại cho em luyện thêm.",
+ "vocab": [
+  {
+   "w": "town house",
+   "pos": "n",
+   "ipa": "/ˈtaʊn haʊs/",
+   "vi": "nhà phố",
+   "ex": "My family lives in a town house near the market.",
+   "exVi": "Gia đình mình sống trong một ngôi nhà phố gần chợ.",
+   "pic": "../img/02_my_house/town-house.png"
+  },
+  {
+   "w": "country house",
+   "pos": "n",
+   "ipa": "/ˈkʌntri haʊs/",
+   "vi": "nhà ở nông thôn",
+   "ex": "My grandparents have a country house with a big garden.",
+   "exVi": "Ông bà mình có một ngôi nhà ở quê với khu vườn rộng.",
+   "pic": "../img/02_my_house/country-house.png"
+  },
+  {
+   "w": "flat",
+   "pos": "n",
+   "ipa": "/flæt/",
+   "vi": "căn hộ",
+   "ex": "We're moving to a new flat next month.",
+   "exVi": "Tháng sau nhà mình chuyển đến một căn hộ mới.",
+   "pic": "../img/02_my_house/apartment.png"
+  },
+  {
+   "w": "living room",
+   "pos": "n",
+   "ipa": "/ˈlɪvɪŋ ruːm/",
+   "vi": "phòng khách",
+   "ex": "We watch TV in the living room every evening.",
+   "exVi": "Tối nào nhà mình cũng xem TV ở phòng khách.",
+   "pic": "../img/02_my_house/living-room.png"
+  },
+  {
+   "w": "bedroom",
+   "pos": "n",
+   "ipa": "/ˈbedruːm/",
+   "vi": "phòng ngủ",
+   "ex": "There are three bedrooms in our flat.",
+   "exVi": "Căn hộ nhà mình có ba phòng ngủ.",
+   "pic": "../img/02_my_house/bedroom.png"
+  },
+  {
+   "w": "kitchen",
+   "pos": "n",
+   "ipa": "/ˈkɪtʃɪn/",
+   "vi": "nhà bếp",
+   "ex": "Mum is cooking dinner in the kitchen.",
+   "exVi": "Mẹ đang nấu bữa tối trong bếp.",
+   "pic": "../img/02_my_house/kitchen.png"
+  },
+  {
+   "w": "bathroom",
+   "pos": "n",
+   "ipa": "/ˈbɑːθruːm/",
+   "vi": "phòng tắm",
+   "ex": "The bathroom is next to my bedroom.",
+   "exVi": "Phòng tắm ở cạnh phòng ngủ của mình.",
+   "pic": "../img/02_my_house/bathroom.png"
+  },
+  {
+   "w": "fridge",
+   "pos": "n",
+   "ipa": "/frɪdʒ/",
+   "vi": "tủ lạnh",
+   "ex": "There is some milk in the fridge.",
+   "exVi": "Có một ít sữa trong tủ lạnh.",
+   "pic": "../img/02_my_house/fridge.png"
+  },
+  {
+   "w": "dishwasher",
+   "pos": "n",
+   "ipa": "/ˈdɪʃwɒʃə(r)/",
+   "vi": "máy rửa bát",
+   "ex": "Please put the bowls in the dishwasher.",
+   "exVi": "Con cho bát vào máy rửa bát nhé.",
+   "pic": "../img/02_my_house/dishwasher.png"
+  },
+  {
+   "w": "sofa",
+   "pos": "n",
+   "ipa": "/ˈsəʊfə/",
+   "vi": "ghế sô-pha",
+   "emo": "🛋️",
+   "ex": "The cat is sleeping on the sofa.",
+   "exVi": "Con mèo đang ngủ trên ghế sô-pha."
+  },
+  {
+   "w": "lamp",
+   "pos": "n",
+   "ipa": "/læmp/",
+   "vi": "cái đèn (bàn, ngủ)",
+   "emo": "💡",
+   "ex": "I need a lamp on my desk.",
+   "exVi": "Mình cần một cái đèn trên bàn học."
+  },
+  {
+   "w": "chest of drawers",
+   "pos": "n",
+   "ipa": "/ˌtʃest əv ˈdrɔːz/",
+   "vi": "tủ có ngăn kéo",
+   "emo": "🗄️",
+   "ex": "My clothes are in the chest of drawers.",
+   "exVi": "Quần áo của mình ở trong tủ ngăn kéo."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Sở hữu cách ('s) — Possessive case",
+   "exp": "Dùng <b>'s<\/b> để nói <b>đồ vật thuộc về ai<\/b>.<ul><li>Sau <b>tên riêng<\/b>: Elena<b>'s<\/b> room (phòng của Elena).<\/li><li>Sau <b>danh từ số ít<\/b>: my mum<b>'s<\/b> book (quyển sách của mẹ mình).<\/li><li>Danh từ số nhiều đã có -s chỉ thêm dấu <b>'<\/b>: my grandparents<b>'<\/b> house.<\/li><\/ul>Đọc <b>'s<\/b> như âm cuối /s/ hoặc /z/: Nick's /nɪks/, Mi's /miːz/.",
+   "forms": [
+    "Người sở hữu + 's + vật được sở hữu",
+    "Nam's house  ·  my sister's desk  ·  my cousin's dad",
+    "Danh từ số nhiều có -s: my parents' room"
+   ],
+   "examples": [
+    {
+     "en": "This is Linh's bedroom.",
+     "vi": "Đây là phòng ngủ của Linh."
+    },
+    {
+     "en": "My brother's bike is in the garden.",
+     "vi": "Xe đạp của anh mình ở trong vườn."
+    },
+    {
+     "en": "My cousin's dad is my uncle.",
+     "vi": "Bố của em họ mình là chú/bác của mình."
+    },
+    {
+     "en": "My grandparents' house is in Ninh Binh.",
+     "vi": "Nhà ông bà mình ở Ninh Bình."
+    }
+   ]
+  },
+  {
+   "title": "Giới từ chỉ vị trí — Prepositions of place",
+   "exp": "Cho biết <b>người hoặc vật ở đâu<\/b>:<ul><li><b>in<\/b> (trong) · <b>on<\/b> (trên, có chạm) · <b>under<\/b> (dưới)<\/li><li><b>behind<\/b> (đằng sau) · <b>in front of<\/b> (đằng trước) · <b>next to<\/b> (bên cạnh)<\/li><li><b>between<\/b> A <b>and<\/b> B (ở giữa A và B)<\/li><\/ul>Hỏi vị trí: <b>Where is / Where are …?<\/b>",
+   "forms": [
+    "S + is / are + giới từ + danh từ",
+    "Where is the …? → It's on / in / under …",
+    "Where are the …? → They're next to / behind …"
+   ],
+   "examples": [
+    {
+     "en": "The books are on the table.",
+     "vi": "Mấy quyển sách ở trên bàn."
+    },
+    {
+     "en": "My school bag is under the bed.",
+     "vi": "Cặp sách của mình ở dưới gầm giường."
+    },
+    {
+     "en": "The lamp is between the bed and the window.",
+     "vi": "Cái đèn ở giữa giường và cửa sổ."
+    },
+    {
+     "en": "Where is the cat? – It's behind the sofa.",
+     "vi": "Con mèo đâu rồi? – Nó ở sau ghế sô-pha."
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Trang trí phòng ngủ (Giving suggestions)",
+  "people": {
+   "A": "Linh",
+   "B": "Mẹ"
+  },
+  "lines": [
+   {
+    "who": "A",
+    "en": "Mum, my bedroom looks boring.",
+    "vi": "Mẹ ơi, phòng ngủ của con trông chán quá."
+   },
+   {
+    "who": "B",
+    "en": "How about putting a picture on the wall?",
+    "vi": "Hay là treo một bức tranh lên tường nhé?"
+   },
+   {
+    "who": "A",
+    "en": "Great idea! And I need a lamp next to my bed.",
+    "vi": "Ý hay đấy ạ! Con cũng cần một cái đèn cạnh giường."
+   },
+   {
+    "who": "B",
+    "en": "Let's go to the department store this weekend.",
+    "vi": "Cuối tuần này mình đi siêu thị bách hoá nhé."
+   },
+   {
+    "who": "A",
+    "en": "Can we buy a small sofa, too?",
+    "vi": "Mình mua thêm một cái sô-pha nhỏ được không ạ?"
+   },
+   {
+    "who": "B",
+    "en": "Your room is small. How about a nice chair instead?",
+    "vi": "Phòng con nhỏ mà. Hay mua một cái ghế đẹp thay vào nhé?"
+   }
+  ]
+ },
+ "reading": {
+  "title": "My new flat",
+  "en": [
+   "Hi, I'm Ben. Last month my family moved from a country house to a flat in the city. Our flat is on the fifth floor. It has a living room, a kitchen, two bedrooms and a bathroom.",
+   "The living room is my favourite room. There is a big sofa in the middle of the room and a TV in front of it. My mum's plants are next to the window. The kitchen is small, but it has a fridge and a dishwasher.",
+   "I share a bedroom with my brother. Our beds are next to each other, and there is a chest of drawers between them. My brother's guitar is behind the door. I miss our garden, but I like our new home."
+  ],
+  "vi": [
+   "Chào các bạn, mình là Ben. Tháng trước gia đình mình chuyển từ một ngôi nhà ở quê đến một căn hộ trong thành phố. Căn hộ ở tầng năm. Có một phòng khách, một bếp, hai phòng ngủ và một phòng tắm.",
+   "Phòng khách là phòng mình thích nhất. Có một chiếc sô-pha lớn ở giữa phòng và một chiếc TV phía trước. Mấy chậu cây của mẹ mình ở cạnh cửa sổ. Bếp thì nhỏ nhưng có tủ lạnh và máy rửa bát.",
+   "Mình ở chung phòng với em trai. Hai cái giường đặt cạnh nhau, ở giữa là một cái tủ ngăn kéo. Cây đàn ghi-ta của em mình ở sau cánh cửa. Mình nhớ khu vườn cũ, nhưng mình thích ngôi nhà mới."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "This is my ___ desk. (sister)",
+   "opts": [
+    "sister",
+    "sister's",
+    "sisters",
+    "sister is"
+   ],
+   "a": 1,
+   "why": "Nói đồ vật của ai → thêm 's sau danh từ số ít: sister's desk."
+  },
+  {
+   "q": "___ house is small.",
+   "opts": [
+    "Nam",
+    "Nams",
+    "Nam's",
+    "Nam is"
+   ],
+   "a": 2,
+   "why": "Sau tên riêng dùng 's để chỉ sở hữu: Nam's house."
+  },
+  {
+   "q": "The cat is ___ the bed and the sofa.",
+   "opts": [
+    "next",
+    "between",
+    "under",
+    "on"
+   ],
+   "a": 1,
+   "why": "Có “… and …” (giữa hai vật) → between A and B."
+  },
+  {
+   "q": "Mum: \"___ putting a picture on the wall?\"",
+   "opts": [
+    "Let's",
+    "How about",
+    "Why",
+    "What"
+   ],
+   "a": 1,
+   "why": "Gợi ý: How about + V-ing? (putting). Let's đi với động từ nguyên mẫu: Let's put…"
+  },
+  {
+   "q": "Which word ends with the sound /z/?",
+   "opts": [
+    "lamps",
+    "sinks",
+    "flats",
+    "sofas"
+   ],
+   "a": 3,
+   "why": "Sau nguyên âm hoặc phụ âm hữu thanh, -s đọc /z/: sofas. Sau /p/, /k/, /t/ đọc /s/: lamps, sinks, flats."
+  },
+  {
+   "q": "In the reading, where is the TV?",
+   "opts": [
+    "Next to the window",
+    "In the kitchen",
+    "In front of the sofa",
+    "Behind the door"
+   ],
+   "a": 2,
+   "why": "Bài đọc: “a big sofa in the middle of the room and a TV in front of it” → TV ở trước sô-pha."
+  }
+ ]
+};</script>
+<script src="../config.js"></script>
+<script src="../common/tracker.js"></script>
+<script src="../common/practice.js"></script>
+<script src="../common/games.js"></script>
+<script src="../common/lesson.js"></script>
+</body>
+</html>

@@ -23,6 +23,30 @@ window.LESSONS = [
   ]
  },
  {
+  "id": "lop6-unit02",
+  "grade": 6,
+  "unit": 2,
+  "title": "My House",
+  "vi": "Ngôi nhà của em",
+  "emoji": "🏠",
+  "date": "2026-11-30",
+  "path": "2026-11-30/lop6-unit02-my-house.html",
+  "words": [
+   "town house",
+   "country house",
+   "flat",
+   "living room",
+   "bedroom",
+   "kitchen",
+   "bathroom",
+   "fridge",
+   "dishwasher",
+   "sofa",
+   "lamp",
+   "chest of drawers"
+  ]
+ },
+ {
   "id": "lop7-unit01",
   "grade": 7,
   "unit": 1,
