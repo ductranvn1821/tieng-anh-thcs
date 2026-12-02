@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lớp 6 · Unit 5: Natural Wonders of Viet Nam</title>
+<meta name="description" content="Kỳ quan thiên nhiên Việt Nam — Tiếng Anh lớp 6, Unit 5">
+<link rel="stylesheet" href="../common/lesson.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/icon-32.png">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+</head>
+<body>
+<div id="app"></div>
+<script>window.LESSON = {
+ "id": "lop6-unit05",
+ "grade": 6,
+ "unit": 5,
+ "title": "Natural Wonders of Viet Nam",
+ "vi": "Kỳ quan thiên nhiên Việt Nam",
+ "emoji": "🏞️",
+ "date": "2026-12-02",
+ "book": "Global Success 6 – Tập 1, Unit 5 (tr. 48–57)",
+ "note": "Bám Unit 5 sách Global Success 6: cảnh vật thiên nhiên, đồ dùng khi đi du lịch, âm /t/ và /d/, danh từ đếm được và không đếm được (some, many, much, a few, a little), động từ khuyết thiếu must / mustn't, hẹn gặp (How about 9 o'clock? – Sure.). Hội thoại và bài đọc viết lại cho em luyện thêm.",
+ "vocab": [
+  {
+   "w": "mountain",
+   "pos": "n",
+   "ipa": "/ˈmaʊntən/",
+   "vi": "núi",
+   "ex": "Fansipan is the highest mountain in Viet Nam.",
+   "exVi": "Phan-xi-păng là ngọn núi cao nhất Việt Nam.",
+   "pic": "../img/22_natural_wonders/mountain.png"
+  },
+  {
+   "w": "river",
+   "pos": "n",
+   "ipa": "/ˈrɪvə(r)/",
+   "vi": "sông",
+   "ex": "We went boating on the river.",
+   "exVi": "Chúng mình đi thuyền trên sông.",
+   "pic": "../img/22_natural_wonders/river.png"
+  },
+  {
+   "w": "waterfall",
+   "pos": "n",
+   "ipa": "/ˈwɔːtəfɔːl/",
+   "vi": "thác nước",
+   "ex": "Ban Gioc Waterfall is in Cao Bang.",
+   "exVi": "Thác Bản Giốc ở Cao Bằng.",
+   "pic": "../img/22_natural_wonders/waterfall.png"
+  },
+  {
+   "w": "forest",
+   "pos": "n",
+   "ipa": "/ˈfɒrɪst/",
+   "vi": "rừng",
+   "ex": "There are many animals in Cuc Phuong forest.",
+   "exVi": "Rừng Cúc Phương có nhiều loài động vật.",
+   "pic": "../img/14_environment/forest.png"
+  },
+  {
+   "w": "cave",
+   "pos": "n",
+   "ipa": "/keɪv/",
+   "vi": "hang động",
+   "ex": "Phong Nha is a famous cave in Quang Binh.",
+   "exVi": "Phong Nha là hang động nổi tiếng ở Quảng Bình.",
+   "pic": "../img/22_natural_wonders/cave.png"
+  },
+  {
+   "w": "desert",
+   "pos": "n",
+   "ipa": "/ˈdezət/",
+   "vi": "sa mạc",
+   "ex": "A desert is a large area of land with very little water.",
+   "exVi": "Sa mạc là vùng đất rộng lớn có rất ít nước.",
+   "pic": "../img/22_natural_wonders/desert.png"
+  },
+  {
+   "w": "island",
+   "pos": "n",
+   "ipa": "/ˈaɪlənd/",
+   "vi": "hòn đảo",
+   "ex": "Ha Long Bay has thousands of islands.",
+   "exVi": "Vịnh Hạ Long có hàng nghìn hòn đảo.",
+   "pic": "../img/22_natural_wonders/island.png"
+  },
+  {
+   "w": "beach",
+   "pos": "n",
+   "ipa": "/biːtʃ/",
+   "vi": "bãi biển",
+   "ex": "We had a picnic on the beach.",
+   "exVi": "Chúng mình đi dã ngoại trên bãi biển.",
+   "pic": "../img/22_natural_wonders/beach.png"
+  },
+  {
+   "w": "compass",
+   "pos": "n",
+   "ipa": "/ˈkʌmpəs/",
+   "vi": "la bàn",
+   "emo": "🧭",
+   "ex": "We're lost. Please give me the compass.",
+   "exVi": "Chúng mình lạc rồi. Đưa mình cái la bàn nhé."
+  },
+  {
+   "w": "backpack",
+   "pos": "n",
+   "ipa": "/ˈbækpæk/",
+   "vi": "ba lô",
+   "emo": "🎒",
+   "ex": "All my things are in my backpack.",
+   "exVi": "Tất cả đồ của mình đều ở trong ba lô."
+  },
+  {
+   "w": "suncream",
+   "pos": "n",
+   "ipa": "/ˈsʌnkriːm/",
+   "vi": "kem chống nắng",
+   "emo": "🧴",
+   "ex": "It's so sunny. I need to put on some suncream.",
+   "exVi": "Trời nắng quá. Mình cần thoa kem chống nắng."
+  },
+  {
+   "w": "sleeping bag",
+   "pos": "n",
+   "ipa": "/ˈsliːpɪŋ bæɡ/",
+   "vi": "túi ngủ",
+   "emo": "🏕️",
+   "ex": "A sleeping bag is useful when you go camping overnight.",
+   "exVi": "Túi ngủ rất có ích khi đi cắm trại qua đêm."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Danh từ đếm được và không đếm được",
+   "exp": "<ul><li><b>Đếm được<\/b> (countable): đếm bằng số, có số ít/số nhiều: a rock, an island → rocks, islands.<\/li><li><b>Không đếm được<\/b> (uncountable): không đếm bằng số, thường không có dạng số nhiều: water, milk, sugar, time, rain, furniture.<\/li><li>Với danh từ <b>đếm được số nhiều<\/b>: <b>some, many, a few<\/b>; hỏi số lượng: <b>How many …?<\/b><\/li><li>Với danh từ <b>không đếm được<\/b>: <b>some, much, a little<\/b>; hỏi: <b>How much …?<\/b><\/li><li>Câu phủ định / câu hỏi thường dùng <b>any<\/b>: There isn't any milk.<\/li><\/ul>",
+   "forms": [
+    "many / a few + N(số nhiều): many islands, a few questions",
+    "much / a little + N(không đếm được): much rain, a little time",
+    "How many + N(số nhiều) …?  /  How much + N(không đếm được) …?"
+   ],
+   "examples": [
+    {
+     "en": "Australia has many natural wonders.",
+     "vi": "Nước Úc có nhiều kỳ quan thiên nhiên."
+    },
+    {
+     "en": "There isn't much rain in summer here.",
+     "vi": "Ở đây mùa hè không có nhiều mưa."
+    },
+    {
+     "en": "I have a few questions to ask you.",
+     "vi": "Mình có vài câu hỏi muốn hỏi bạn."
+    },
+    {
+     "en": "How much sugar do you need for your tea?",
+     "vi": "Bạn cần bao nhiêu đường cho tách trà?"
+    }
+   ]
+  },
+  {
+   "title": "Động từ khuyết thiếu must / mustn't",
+   "exp": "<ul><li><b>must<\/b> + V nguyên mẫu: việc <b>rất cần thiết, rất quan trọng<\/b> (phải làm).<\/li><li><b>mustn't<\/b> (must not) + V nguyên mẫu: việc <b>không được phép<\/b> làm (cấm).<\/li><li>Dùng giống nhau cho mọi chủ ngữ: I / you / he / she / it / we / they <b>must<\/b> — không thêm -s.<\/li><\/ul>Hẹn gặp: <b>Let's go for a picnic this Sunday.<\/b> – <b>What time can we meet?<\/b> – <b>How about 9 o'clock?<\/b> – <b>Sure. I'll meet you at that time.<\/b>",
+   "forms": [
+    "(+) S + must + V(nguyên mẫu)",
+    "(−) S + mustn't + V(nguyên mẫu)",
+    "How about + giờ? → Sure. / That's fine."
+   ],
+   "examples": [
+    {
+     "en": "We must arrive on time.",
+     "vi": "Chúng ta phải đến đúng giờ."
+    },
+    {
+     "en": "You mustn't travel alone. Always go in a group.",
+     "vi": "Bạn không được đi một mình. Luôn đi theo nhóm."
+    },
+    {
+     "en": "You mustn't make lots of noise in the museum.",
+     "vi": "Bạn không được làm ồn trong bảo tàng."
+    },
+    {
+     "en": "How about meeting at 9 o'clock? – Sure.",
+     "vi": "Hẹn gặp lúc 9 giờ nhé? – Được thôi."
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Hẹn đi cắm trại (Making an appointment)",
+  "people": {
+   "A": "Linh",
+   "B": "Đạt"
+  },
+  "lines": [
+   {
+    "who": "A",
+    "en": "Dat, let's go camping near the waterfall this Saturday.",
+    "vi": "Đạt ơi, thứ Bảy này đi cắm trại gần thác nước nhé."
+   },
+   {
+    "who": "B",
+    "en": "Great idea! What time can we meet?",
+    "vi": "Ý hay đấy! Mấy giờ chúng mình gặp nhau?"
+   },
+   {
+    "who": "A",
+    "en": "How about 7 o'clock at the school gate?",
+    "vi": "7 giờ ở cổng trường được không?"
+   },
+   {
+    "who": "B",
+    "en": "Sure. What must I bring?",
+    "vi": "Được. Mình phải mang gì?"
+   },
+   {
+    "who": "A",
+    "en": "You must bring a sleeping bag and some suncream. It's very sunny there.",
+    "vi": "Bạn phải mang túi ngủ và kem chống nắng. Ở đó nắng lắm."
+   },
+   {
+    "who": "B",
+    "en": "OK. And we mustn't swim near the waterfall. It's dangerous!",
+    "vi": "Ừ. Và chúng mình không được bơi gần thác. Nguy hiểm lắm!"
+   }
+  ]
+ },
+ "reading": {
+  "title": "A travel guide — Phong Nha",
+  "en": [
+   "Phong Nha – Ke Bang National Park is in Quang Binh. It is famous for its amazing caves, green forests and clear rivers. Many tourists visit it every year.",
+   "You can take a boat along the river into Phong Nha Cave. Inside the cave, there are many beautiful rocks of different shapes and sizes. You can also go hiking in the forest and swim in a few cool streams.",
+   "When you visit, remember these rules. You must follow your tour guide. You mustn't touch the rocks in the caves, and you mustn't litter. You must bring some water and a raincoat because there is much rain in autumn."
+  ],
+  "vi": [
+   "Vườn quốc gia Phong Nha – Kẻ Bàng ở Quảng Bình. Nơi đây nổi tiếng với những hang động kỳ thú, rừng xanh và những dòng sông trong vắt. Hằng năm có rất nhiều du khách đến thăm.",
+   "Bạn có thể đi thuyền dọc sông vào động Phong Nha. Trong hang có rất nhiều khối đá đẹp với đủ hình dáng và kích thước. Bạn cũng có thể đi bộ đường dài trong rừng và bơi ở vài con suối mát.",
+   "Khi đến thăm, hãy nhớ các quy định sau. Bạn phải đi theo hướng dẫn viên. Bạn không được chạm vào đá trong hang và không được xả rác. Bạn phải mang theo nước và áo mưa vì mùa thu ở đây mưa nhiều."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Ha Long Bay has ___ islands.",
+   "opts": [
+    "much",
+    "many",
+    "a little",
+    "any"
+   ],
+   "a": 1,
+   "why": "“islands” là danh từ đếm được số nhiều, câu khẳng định → many."
+  },
+  {
+   "q": "There isn't ___ milk in the fridge. It's empty.",
+   "opts": [
+    "many",
+    "a few",
+    "any",
+    "a"
+   ],
+   "a": 2,
+   "why": "Câu phủ định với danh từ không đếm được (milk) → any."
+  },
+  {
+   "q": "How ___ sugar do you need for your tea?",
+   "opts": [
+    "many",
+    "much",
+    "few",
+    "lot"
+   ],
+   "a": 1,
+   "why": "“sugar” không đếm được → How much."
+  },
+  {
+   "q": "You ___ make lots of noise in the museum.",
+   "opts": [
+    "must",
+    "mustn't",
+    "musts",
+    "don't must"
+   ],
+   "a": 1,
+   "why": "Làm ồn trong bảo tàng là việc không được phép → mustn't."
+  },
+  {
+   "q": "I want to speak English better. I ___ practise more.",
+   "opts": [
+    "mustn't",
+    "must",
+    "musts",
+    "am must"
+   ],
+   "a": 1,
+   "why": "Luyện tập là việc cần thiết → must + V nguyên mẫu (không thêm -s, không dùng am)."
+  },
+  {
+   "q": "In the travel guide, what mustn't you do in the caves?",
+   "opts": [
+    "Follow the tour guide",
+    "Bring water",
+    "Touch the rocks",
+    "Take a boat"
+   ],
+   "a": 2,
+   "why": "Bài đọc: “You mustn't touch the rocks in the caves, and you mustn't litter.”"
+  }
+ ]
+};</script>
+<script src="../config.js"></script>
+<script src="../common/tracker.js"></script>
+<script src="../common/practice.js"></script>
+<script src="../common/games.js"></script>
+<script src="../common/lesson.js"></script>
+</body>
+</html>

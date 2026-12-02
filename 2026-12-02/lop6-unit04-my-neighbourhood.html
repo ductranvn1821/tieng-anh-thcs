@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lớp 6 · Unit 4: My Neighbourhood</title>
+<meta name="description" content="Khu phố của em — Tiếng Anh lớp 6, Unit 4">
+<link rel="stylesheet" href="../common/lesson.css">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/icon-32.png">
+<link rel="apple-touch-icon" href="../icons/icon-180.png">
+</head>
+<body>
+<div id="app"></div>
+<script>window.LESSON = {
+ "id": "lop6-unit04",
+ "grade": 6,
+ "unit": 4,
+ "title": "My Neighbourhood",
+ "vi": "Khu phố của em",
+ "emoji": "🏘️",
+ "date": "2026-12-02",
+ "book": "Global Success 6 – Tập 1, Unit 4 (tr. 38–47)",
+ "note": "Bám Unit 4 sách Global Success 6: địa điểm trong khu phố, tính từ miêu tả nơi chốn, âm /ɪ/ và /iː/, so sánh hơn của tính từ (smaller, more expensive), hỏi và chỉ đường (Could you tell me the way to…?). Hội thoại và bài đọc viết lại cho em luyện thêm.",
+ "vocab": [
+  {
+   "w": "square",
+   "pos": "n",
+   "ipa": "/skweə(r)/",
+   "vi": "quảng trường",
+   "ex": "There is a big square in the centre of our town.",
+   "exVi": "Có một quảng trường lớn ở trung tâm thị trấn của mình.",
+   "pic": "../img/21_neighbourhood/square.png"
+  },
+  {
+   "w": "art gallery",
+   "pos": "n",
+   "ipa": "/ˈɑːt ˌɡæləri/",
+   "vi": "phòng trưng bày tranh",
+   "ex": "We can see beautiful paintings at the art gallery.",
+   "exVi": "Chúng mình có thể xem những bức tranh đẹp ở phòng trưng bày.",
+   "pic": "../img/21_neighbourhood/art-gallery.png"
+  },
+  {
+   "w": "cathedral",
+   "pos": "n",
+   "ipa": "/kəˈθiːdrəl/",
+   "vi": "nhà thờ lớn",
+   "ex": "The old cathedral is very beautiful at night.",
+   "exVi": "Nhà thờ lớn cổ kính rất đẹp vào ban đêm.",
+   "pic": "../img/21_neighbourhood/cathedral.png"
+  },
+  {
+   "w": "temple",
+   "pos": "n",
+   "ipa": "/ˈtempl/",
+   "vi": "đền, chùa",
+   "ex": "There is an old temple near my house.",
+   "exVi": "Gần nhà mình có một ngôi đền cổ.",
+   "pic": "../img/13_cities_world/temple.png"
+  },
+  {
+   "w": "railway station",
+   "pos": "n",
+   "ipa": "/ˈreɪlweɪ ˌsteɪʃn/",
+   "vi": "ga tàu hoả",
+   "ex": "Go straight and the railway station is on your left.",
+   "exVi": "Đi thẳng, ga tàu hoả ở bên trái bạn.",
+   "pic": "../img/21_neighbourhood/railway-station.png"
+  },
+  {
+   "w": "noisy",
+   "pos": "adj",
+   "ipa": "/ˈnɔɪzi/",
+   "vi": "ồn ào",
+   "ex": "My street is noisy because there is a lot of traffic.",
+   "exVi": "Phố nhà mình ồn ào vì có nhiều xe cộ.",
+   "pic": "../img/21_neighbourhood/noisy.png"
+  },
+  {
+   "w": "peaceful",
+   "pos": "adj",
+   "ipa": "/ˈpiːsfl/",
+   "vi": "yên bình",
+   "ex": "The countryside is more peaceful than the city.",
+   "exVi": "Vùng quê yên bình hơn thành phố.",
+   "pic": "../img/21_neighbourhood/peaceful.png"
+  },
+  {
+   "w": "crowded",
+   "pos": "adj",
+   "ipa": "/ˈkraʊdɪd/",
+   "vi": "đông đúc",
+   "ex": "The market is crowded on Sunday mornings.",
+   "exVi": "Chợ đông đúc vào sáng Chủ nhật.",
+   "pic": "../img/21_neighbourhood/crowded.png"
+  },
+  {
+   "w": "convenient",
+   "pos": "adj",
+   "ipa": "/kənˈviːniənt/",
+   "vi": "thuận tiện",
+   "ex": "Living near a bus stop is very convenient.",
+   "exVi": "Sống gần trạm xe buýt rất thuận tiện.",
+   "pic": "../img/21_neighbourhood/convenient.png"
+  },
+  {
+   "w": "modern",
+   "pos": "adj",
+   "ipa": "/ˈmɒdn/",
+   "vi": "hiện đại",
+   "ex": "There are many modern buildings in my city.",
+   "exVi": "Thành phố mình có nhiều toà nhà hiện đại.",
+   "pic": "../img/21_neighbourhood/modern.png"
+  },
+  {
+   "w": "expensive",
+   "pos": "adj",
+   "ipa": "/ɪkˈspensɪv/",
+   "vi": "đắt",
+   "ex": "Food in the city is more expensive than in the village.",
+   "exVi": "Đồ ăn ở thành phố đắt hơn ở làng quê.",
+   "pic": "../img/21_neighbourhood/expensive.png"
+  },
+  {
+   "w": "turn left",
+   "pos": "v",
+   "ipa": "/tɜːn left/",
+   "vi": "rẽ trái",
+   "emo": "⬅️",
+   "ex": "Cross the road, and then turn left.",
+   "exVi": "Băng qua đường rồi rẽ trái."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "So sánh hơn của tính từ (Comparative adjectives)",
+   "exp": "Dùng để <b>so sánh hai người hoặc hai vật<\/b>.<ul><li>Tính từ <b>ngắn<\/b> (1 âm tiết): thêm <b>-er<\/b>: tall → taller, small → smaller; tận cùng -e chỉ thêm -r: large → larger; phụ âm–nguyên âm–phụ âm thì gấp đôi: big → bigger, hot → hotter.<\/li><li>Tính từ 2 âm tiết tận cùng <b>-y<\/b>: đổi y → <b>i + er<\/b>: noisy → noisier, busy → busier.<\/li><li>Tính từ <b>dài<\/b> (2–3 âm tiết trở lên): thêm <b>more<\/b> phía trước: more expensive, more peaceful, more modern.<\/li><li>Bất quy tắc: good → <b>better<\/b>, bad → <b>worse<\/b>.<\/li><\/ul>",
+   "forms": [
+    "S + be + adj-er + than + O",
+    "S + be + more + adj + than + O",
+    "Is A + adj-er / more adj + than B?  →  Yes, it is. / No, it isn't."
+   ],
+   "examples": [
+    {
+     "en": "My neighbourhood is noisier than your neighbourhood.",
+     "vi": "Khu phố của mình ồn hơn khu phố của bạn."
+    },
+    {
+     "en": "The square in Ha Noi is bigger than the square in Hoi An.",
+     "vi": "Quảng trường ở Hà Nội lớn hơn quảng trường ở Hội An."
+    },
+    {
+     "en": "Living in the countryside is more peaceful than living in a city.",
+     "vi": "Sống ở nông thôn yên bình hơn sống ở thành phố."
+    },
+    {
+     "en": "Is the city more exciting than the village? – Yes, it is.",
+     "vi": "Thành phố có thú vị hơn làng quê không? – Có."
+    }
+   ]
+  },
+  {
+   "title": "Hỏi và chỉ đường (Asking for and giving directions)",
+   "exp": "Hỏi đường lịch sự: bắt đầu bằng <b>Excuse me<\/b>.<ul><li>Hỏi: <b>Could you tell me the way to …, please?<\/b> / <b>Where's the nearest …?<\/b><\/li><li>Chỉ: <b>go straight<\/b> (đi thẳng), <b>turn left / right<\/b> (rẽ trái/phải), <b>cross the road<\/b> (băng qua đường), <b>take the first / second turning on the left<\/b> (rẽ vào ngã thứ nhất/thứ hai bên trái).<\/li><li>Vị trí: <b>It's on your left / right.<\/b><\/li><li>Rủ rê: <b>Let's …<\/b> / <b>Shall we …?<\/b><\/li><\/ul>",
+   "forms": [
+    "Excuse me. Could you tell me the way to the + place, please?",
+    "Go straight. Take the second turning on the left.",
+    "Turn right. It's on your left.",
+    "Shall we go there first? / Let's go to the park."
+   ],
+   "examples": [
+    {
+     "en": "Excuse me. Could you tell me the way to the cinema, please?",
+     "vi": "Xin lỗi. Bạn chỉ giúp mình đường đến rạp chiếu phim được không?"
+    },
+    {
+     "en": "Go along this street. It's on your left.",
+     "vi": "Đi dọc con phố này. Nó ở bên trái bạn."
+    },
+    {
+     "en": "Where's the nearest post office? – Take the first turning on the right.",
+     "vi": "Bưu điện gần nhất ở đâu? – Rẽ vào ngã thứ nhất bên phải."
+    },
+    {
+     "en": "Shall we go to the art gallery first?",
+     "vi": "Chúng mình đi phòng trưng bày tranh trước nhé?"
+    }
+   ]
+  }
+ ],
+ "dialog": {
+  "title": "Hỏi đường đến bảo tàng (Asking for directions)",
+  "people": {
+   "A": "Minh",
+   "B": "Cô bán hàng"
+  },
+  "lines": [
+   {
+    "who": "A",
+    "en": "Excuse me. Could you tell me the way to the museum, please?",
+    "vi": "Cháu xin lỗi. Cô chỉ giúp cháu đường đến bảo tàng được không ạ?"
+   },
+   {
+    "who": "B",
+    "en": "Sure. Go straight along this street to the square.",
+    "vi": "Được cháu. Đi thẳng theo phố này đến quảng trường."
+   },
+   {
+    "who": "A",
+    "en": "And then?",
+    "vi": "Rồi sau đó ạ?"
+   },
+   {
+    "who": "B",
+    "en": "Cross the road and take the second turning on the left.",
+    "vi": "Băng qua đường rồi rẽ vào ngã thứ hai bên trái."
+   },
+   {
+    "who": "A",
+    "en": "Is it far? The street is so crowded today.",
+    "vi": "Có xa không ạ? Hôm nay phố đông quá."
+   },
+   {
+    "who": "B",
+    "en": "No, it's near. The museum is on your right, next to the cathedral.",
+    "vi": "Không xa đâu. Bảo tàng ở bên phải cháu, cạnh nhà thờ lớn."
+   }
+  ]
+ },
+ "reading": {
+  "title": "Ngan's blog — My new neighbourhood",
+  "en": [
+   "Last month my family moved from a small village to a neighbourhood in Hue City. My new neighbourhood is bigger and more modern than my old village. There is a railway station, a market and a beautiful art gallery.",
+   "I like many things here. It is more convenient because the shops and my school are very near. The people are friendly, and the food at the market is delicious.",
+   "However, there are two things I dislike. The streets are noisier and more crowded, especially in the morning. Things in the city are also more expensive. Sometimes I miss my peaceful village!"
+  ],
+  "vi": [
+   "Tháng trước gia đình mình chuyển từ một làng nhỏ đến một khu phố ở thành phố Huế. Khu phố mới lớn hơn và hiện đại hơn làng cũ của mình. Ở đây có ga tàu hoả, chợ và một phòng trưng bày tranh rất đẹp.",
+   "Mình thích nhiều thứ ở đây. Ở đây thuận tiện hơn vì cửa hàng và trường học đều rất gần. Mọi người thân thiện, đồ ăn ở chợ thì ngon.",
+   "Tuy vậy, có hai điều mình không thích. Phố xá ồn hơn và đông hơn, nhất là buổi sáng. Đồ ở thành phố cũng đắt hơn. Đôi khi mình nhớ ngôi làng yên bình của mình!"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "This building is ___ than that building.",
+   "opts": [
+    "tall",
+    "taller",
+    "more tall",
+    "tallest"
+   ],
+   "a": 1,
+   "why": "“tall” là tính từ ngắn (1 âm tiết) → thêm -er: taller."
+  },
+  {
+   "q": "My street is ___ than your street.",
+   "opts": [
+    "noisyer",
+    "more noisy",
+    "noisier",
+    "noisy"
+   ],
+   "a": 2,
+   "why": "Tính từ 2 âm tiết tận cùng -y → đổi y thành i rồi thêm -er: noisier."
+  },
+  {
+   "q": "A house in the city is ___ than a house in the countryside.",
+   "opts": [
+    "expensiver",
+    "more expensive",
+    "expensive",
+    "most expensive"
+   ],
+   "a": 1,
+   "why": "“expensive” là tính từ dài (3 âm tiết) → more expensive than."
+  },
+  {
+   "q": "The square in Ha Noi is ___ than the square in Hoi An.",
+   "opts": [
+    "biger",
+    "more big",
+    "bigger",
+    "big"
+   ],
+   "a": 2,
+   "why": "big: phụ âm – nguyên âm – phụ âm → gấp đôi g rồi thêm -er: bigger."
+  },
+  {
+   "q": "A: \"Could you tell me the way to the bank?\" – B: \"___\"",
+   "opts": [
+    "Go straight. It's on your left.",
+    "Yes, it is.",
+    "Let's go to the bank.",
+    "It's more modern."
+   ],
+   "a": 0,
+   "why": "Người ta hỏi đường → trả lời bằng chỉ dẫn: Go straight… It's on your left."
+  },
+  {
+   "q": "In the blog, what does Ngan dislike about her new neighbourhood?",
+   "opts": [
+    "The friendly people",
+    "The noisy, crowded streets",
+    "The art gallery",
+    "Her school is near"
+   ],
+   "a": 1,
+   "why": "Bài đọc: “The streets are noisier and more crowded…” và đồ đắt hơn — đó là điều Ngân không thích."
+  }
+ ]
+};</script>
+<script src="../config.js"></script>
+<script src="../common/tracker.js"></script>
+<script src="../common/practice.js"></script>
+<script src="../common/games.js"></script>
+<script src="../common/lesson.js"></script>
+</body>
+</html>

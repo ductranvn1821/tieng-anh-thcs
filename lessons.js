@@ -71,6 +71,54 @@ window.LESSONS = [
   ]
  },
  {
+  "id": "lop6-unit04",
+  "grade": 6,
+  "unit": 4,
+  "title": "My Neighbourhood",
+  "vi": "Khu phố của em",
+  "emoji": "🏘️",
+  "date": "2026-12-02",
+  "path": "2026-12-02/lop6-unit04-my-neighbourhood.html",
+  "words": [
+   "square",
+   "art gallery",
+   "cathedral",
+   "temple",
+   "railway station",
+   "noisy",
+   "peaceful",
+   "crowded",
+   "convenient",
+   "modern",
+   "expensive",
+   "turn left"
+  ]
+ },
+ {
+  "id": "lop6-unit05",
+  "grade": 6,
+  "unit": 5,
+  "title": "Natural Wonders of Viet Nam",
+  "vi": "Kỳ quan thiên nhiên Việt Nam",
+  "emoji": "🏞️",
+  "date": "2026-12-02",
+  "path": "2026-12-02/lop6-unit05-natural-wonders-of-viet-nam.html",
+  "words": [
+   "mountain",
+   "river",
+   "waterfall",
+   "forest",
+   "cave",
+   "desert",
+   "island",
+   "beach",
+   "compass",
+   "backpack",
+   "suncream",
+   "sleeping bag"
+  ]
+ },
+ {
   "id": "lop7-unit01",
   "grade": 7,
   "unit": 1,
